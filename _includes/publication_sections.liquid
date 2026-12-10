@@ -17,6 +17,12 @@
   .publication-section .publications .abbr .badge div {
     color: inherit;
   }
+  .publication-section .periodical {
+    display: inline;
+  }
+  .publication-section .periodical + .periodical {
+    font-style: italic;
+  }
   .publications .author em,
   .publications .author sup,
   .publications .author-contribution strong,
@@ -34,6 +40,7 @@
 <section id="selected-publications" class="publication-section" aria-labelledby="selected-publications-title">
   <h2 id="selected-publications-title">Selected Publications</h2>
   <div class="publications">
+    {% bibliography --file under_review --group_by none %}
     {% comment %}Keep paper anchors unique when the same paper also appears in the full list.{% endcomment %}
     {% capture selected_bibliography %}{% bibliography --group_by none --query @*[selected=true]* %}{% endcapture %}
     {{ selected_bibliography | replace: 'id="', 'id="selected-' }}

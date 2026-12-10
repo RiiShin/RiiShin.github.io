@@ -57,6 +57,35 @@ cv:
         location: Singapore
         start_date: "2021-05-01"
         end_date: "2021-07-01"
+    Publications:
+      - title: Identifying a Credit Assignment Gap and Improving On-Policy Distillation for Visual Agents
+        publisher: Submitted to ICLR 2027 · Under Review
+        summary: As the first author
+      - title: "CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation"
+        date: "2027"
+        publisher: AAAI 2027 (forthcoming)
+        url: https://arxiv.org/abs/2612.04958
+        summary: "Chenhao Ding, Jizhou Han, Xin Jin, SongLin Dong, Qiang Wang, Jianchao Zhao, Jiashuo Li, **Lixin Xiu**"
+      - title: "FIRE: Fisher-Inspired Representation Enhancement for Vision-Language Model Adaptation"
+        date: "2027"
+        publisher: AAAI 2027 (forthcoming)
+        url: https://arxiv.org/abs/2612.04957
+        summary: "Chenhao Ding, Xin Jin, Jizhou Han, SongLin Dong, Qiang Wang, **Lixin Xiu**, Yihong Gong"
+      - title: "Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation"
+        date: "2026"
+        publisher: arXiv preprint
+        url: https://arxiv.org/abs/2611.19901
+        summary: "Chenhao Ding, Jizhou Han, **Lixin Xiu**, Muyao Wang, Songlin Dong, Hideki Nakayama"
+      - title: "StreamDuo: A Live Commentator and a Research Agent for Unseen Games"
+        date: "2026"
+        publisher: arXiv preprint
+        url: https://arxiv.org/abs/2611.01120
+        summary: "Zixian Gao, Penghao Luo, Xiangcheng Cao, **Lixin Xiu**, Ziqi Cai, Zhen Li, Erwin Wu, Kaipeng Zhang"
+      - title: "DirCast: Live Esports Directing and Commentary with a Single Streaming Video-Language Model"
+        date: "2026"
+        publisher: arXiv preprint
+        url: https://arxiv.org/abs/2610.31734
+        summary: "Zixian Gao, **Lixin Xiu**, Penghao Luo, Xiangcheng Cao, Ziqi Cai, Zhen Li, Erwin Wu, Kaipeng Zhang"
     Awards:
       - title: JSPS Research Fellowship (DC2)
         date: "2027-04-01"

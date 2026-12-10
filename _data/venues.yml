@@ -4,5 +4,11 @@ EMNLP Findings:
   color: "#c94bc2"
 ICLR:
   color: "#c94bc2"
+Under Review:
+  color: "#c94bc2"
 ICML Oral:
   color: "#c94bc2"
+AAAI:
+  color: "#c94bc2"
+arXiv:
+  color: "#b7b7c4"
