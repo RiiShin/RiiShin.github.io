@@ -32,7 +32,7 @@ I’m actively looking for full-time research positions. If you’d like to chat
 ## Education
 
 - **The University of Tokyo**, Tokyo, Japan  
-  PhD in Information Science and Technology · Oct 2024 – Sep 2027 (expected)  
+  PhD in Information Science and Technology · Oct 2024 – Mar 2028 (expected)  
   Supervisor: Prof. Hideki Nakayama
 - **The University of Tokyo**, Tokyo, Japan  
   Master of Information Science and Technology · Oct 2022 – Sep 2024  
